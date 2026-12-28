@@ -2,7 +2,7 @@
 
 [English](README.md) · **Bahasa Indonesia**
 
-[![ci](https://github.com/lexyerresta/nobypass/actions/workflows/ci.yml/badge.svg)](https://github.com/lexyerresta/nobypass/actions/workflows/ci.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![ci](https://github.com/nodezio-hq/nobypass/actions/workflows/ci.yml/badge.svg)](https://github.com/nodezio-hq/nobypass/actions/workflows/ci.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **AI bilang sudah mengikuti arsitekturmu. Cek dulu.**
 
@@ -71,7 +71,7 @@ Kebutuhan: Node.js 20 atau lebih baru (CLI-nya ditulis dengan TypeScript), dan p
 
 ```bash
 # 1. Pasang di proyekmu (rilis npm segera menyusul; sementara pasang dari GitHub)
-npm install --save-dev github:lexyerresta/nobypass
+npm install --save-dev github:nodezio-hq/nobypass
 
 # 2. Biarkan NoBypass membaca proyekmu dan mengusulkan kontrak
 npx nobypass init
@@ -93,7 +93,7 @@ npx nobypass baseline create
 npx nobypass check --since origin/main   # gagal hanya untuk pelanggaran baru di branch ini
 ```
 
-**Proyek Python, Java, atau PHP tanpa `package.json`?** Lewati langkah 1, lalu awali setiap perintah dengan paket GitHub-nya, misalnya `npx --yes github:lexyerresta/nobypass init`. Node.js tetap dibutuhkan, tapi tidak ada yang ditambahkan ke proyekmu.
+**Proyek Python, Java, atau PHP tanpa `package.json`?** Lewati langkah 1, lalu awali setiap perintah dengan paket GitHub-nya, misalnya `npx --yes github:nodezio-hq/nobypass init`. Node.js tetap dibutuhkan, tapi tidak ada yang ditambahkan ke proyekmu.
 
 ## Apa yang terjadi di tiap langkah
 
@@ -272,7 +272,7 @@ NoBypass membuktikan bahwa pelanggaran yang *bisa dideteksi* tidak ada. Itu lebi
 ## Kontribusi
 
 ```bash
-git clone https://github.com/lexyerresta/nobypass.git
+git clone https://github.com/nodezio-hq/nobypass.git
 cd nobypass
 npm install          # sekaligus membangun dist/
 npm test             # 186 tes: kasus rule untuk tiap adapter dan stack, fixture, --since, discovery, CLI
