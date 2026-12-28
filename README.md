@@ -2,7 +2,7 @@
 
 **English** · [Bahasa Indonesia](README.id.md)
 
-[![ci](https://github.com/lexyerresta/nobypass/actions/workflows/ci.yml/badge.svg)](https://github.com/lexyerresta/nobypass/actions/workflows/ci.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![ci](https://github.com/nodezio-hq/nobypass/actions/workflows/ci.yml/badge.svg)](https://github.com/nodezio-hq/nobypass/actions/workflows/ci.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Your AI said it followed your architecture. Check.**
 
@@ -69,7 +69,7 @@ Requirements: Node.js 20 or newer (the CLI is written in TypeScript), and a proj
 
 ```bash
 # 1. Install into your project (npm release coming; install from GitHub until then)
-npm install --save-dev github:lexyerresta/nobypass
+npm install --save-dev github:nodezio-hq/nobypass
 
 # 2. Let NoBypass read your project and propose a contract
 npx nobypass init
@@ -91,7 +91,7 @@ npx nobypass baseline create
 npx nobypass check --since origin/main   # fail only on what is new on this branch
 ```
 
-**Python, Java or PHP project without a `package.json`?** Skip step 1 and prefix every command with the GitHub package instead, for example `npx --yes github:lexyerresta/nobypass init`. Node.js is still required, but nothing is added to your project.
+**Python, Java or PHP project without a `package.json`?** Skip step 1 and prefix every command with the GitHub package instead, for example `npx --yes github:nodezio-hq/nobypass init`. Node.js is still required, but nothing is added to your project.
 
 ## What happens at each step
 
@@ -270,7 +270,7 @@ NoBypass proves that *detectable* violations are absent, which is narrower than 
 ## Contributing
 
 ```bash
-git clone https://github.com/lexyerresta/nobypass.git
+git clone https://github.com/nodezio-hq/nobypass.git
 cd nobypass
 npm install          # also builds dist/
 npm test             # 186 tests: rule cases for every adapter and stack, fixtures, --since, discovery, CLI
